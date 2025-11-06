@@ -4,7 +4,7 @@ This is a solution for the Backend Developer Internship Assignment. It is a mini
 
 ### Demo Video
 
-[Link to your 30-second CLI demo video here]
+[click here to see semo viedo](https://drive.google.com/file/d/1G5pFoF3pXN6dKHXdgHzA6sdpuH-o79m9/view?usp=sharing)
 
 ---
 
@@ -21,7 +21,7 @@ This is a solution for the Backend Developer Internship Assignment. It is a mini
 ## 🔧 Setup Instructions
 
 ### Prerequisites
-* Python 3.x
+* Python 3.14.0
 
 ### Installation
 
@@ -171,9 +171,15 @@ Fetching 'dead' (DLQ) jobs...
 
 ## ⚖️ Assumptions & Future Improvements
 
-This solution implements the core engine. Given the time constraints, the following features were considered but not implemented:
+This solution implements the core engine and all required features for a robust single-worker system. Given the time constraints, the following features were considered but not implemented:
 
-* **`dlq retry [job_id]`:** The `dlq` command currently only lists dead jobs. A high-priority next step would be to implement a command to manually retry a job from the DLQ (by updating its state to `pending`).
 * **True Parallel Workers:** The `worker start --count 3` command is parsed, but this version runs a single-process loop. True parallel processing would be the next major feature, implemented using Python's `multiprocessing` library.
-* **Graceful Shutdown (`worker stop`):** Workers are currently stopped with `Ctrl+C` (which is graceful). A `worker stop` command from a separate terminal would require inter-process communication (e.t., using PID files or signals) to tell the running worker process to stop.
+* **Graceful Shutdown (`worker stop`):** Workers are currently stopped with `Ctrl+C` (which is graceful). A `worker stop` command from a separate terminal would require inter-process communication (e.g., using PID files or signals) to tell the running worker process to stop.
 * **Global Configuration:** Job configuration (like `max_retries`) is set per-job on enqueue. A `config` command to manage global defaults (e.g., in a `config.json`) was outside the scope of this initial version.
+
+
+
+## Contact
+
+* **Name:** Charith Koka
+* **Email:** [jnanacharithkoka@gmail.com]
