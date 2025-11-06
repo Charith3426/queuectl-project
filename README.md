@@ -4,7 +4,7 @@ This is a solution for the Backend Developer Internship Assignment. It is a mini
 
 ### Demo Video
 
-[click here to see semo viedo](https://drive.google.com/file/d/1G5pFoF3pXN6dKHXdgHzA6sdpuH-o79m9/view?usp=sharing)
+[click here to see demo viedo](https://drive.google.com/file/d/1G5pFoF3pXN6dKHXdgHzA6sdpuH-o79m9/view?usp=sharing)
 
 ---
 
